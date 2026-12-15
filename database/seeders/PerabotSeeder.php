@@ -12,7 +12,7 @@ class PerabotSeeder extends Seeder
         $items = [
             [
                 'id_perabot' => 'PRB-001',
-                'gambar' => 'https://images.unsplash.com/photo-1530018607912-eff2df162f11?w=600',
+                'gambar' => 'mejamakan.jpeg',
                 'nama_perabot' => 'Meja Makan Minimalis 4 Kursi',
                 'bahan' => 'Kayu Jati',
                 'ukuran' => '120 x 80 x 75 cm',
@@ -20,7 +20,7 @@ class PerabotSeeder extends Seeder
             ],
             [
                 'id_perabot' => 'PRB-002',
-                'gambar' => 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600',
+                'gambar' => 'sofa.jpeg',
                 'nama_perabot' => 'Sofa Ruang Tamu 3 Dudukan',
                 'bahan' => 'Kain Fabric & Kayu',
                 'ukuran' => '210 x 85 x 80 cm',
@@ -28,7 +28,7 @@ class PerabotSeeder extends Seeder
             ],
             [
                 'id_perabot' => 'PRB-003',
-                'gambar' => 'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600',
+                'gambar' => 'lemari.jpeg',
                 'nama_perabot' => 'Lemari Pakaian 2 Pintu Sliding',
                 'bahan' => 'Kayu Olahan / MDF',
                 'ukuran' => '120 x 55 x 200 cm',
@@ -36,7 +36,7 @@ class PerabotSeeder extends Seeder
             ],
             [
                 'id_perabot' => 'PRB-004',
-                'gambar' => 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600',
+                'gambar' => 'rak.jpeg',
                 'nama_perabot' => 'Rak Dapur Serbaguna 4 Susun',
                 'bahan' => 'Besi & Kayu',
                 'ukuran' => '80 x 40 x 140 cm',
