@@ -2,21 +2,16 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\PerabotController;
-use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Route;
-use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Route;
 
 $sqlitePath = config('database.connections.sqlite.database');
 if (config('database.default') === 'sqlite' && $sqlitePath && $sqlitePath !== ':memory:') {
     if (!File::exists($sqlitePath)) {
         File::ensureDirectoryExists(dirname($sqlitePath));
         File::put($sqlitePath, '');
-        Artisan::call('migrate', ['--force' => true, '--seed' => true]);
     }
 }
-
-// Route aplikasi kamu di bawah ini...
 
 Route::get('/', [PerabotController::class, 'publicIndex'])->name('home');
 
