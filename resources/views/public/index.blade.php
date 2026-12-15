@@ -90,7 +90,12 @@
                     <div class="col-md-4 col-sm-6">
                         <div class="card h-100 shadow-sm border-0">
                             @if ($item->gambar)
-                                <img src="{{ asset('storage/' . $item->gambar) }}" class="card-img-top perabot-img" alt="{{ $item->nama_perabot }}">
+                                @php
+                                    $imgSrc = \Illuminate\Support\Str::startsWith($item->gambar, ['http://', 'https://'])
+                                        ? $item->gambar
+                                        : asset($item->gambar);
+                                @endphp
+                                <img src="{{ $imgSrc }}" class="card-img-top perabot-img" alt="{{ $item->nama_perabot }}">
                             @else
                                 <div class="bg-secondary text-white d-flex align-items-center justify-content-center perabot-img">
                                     Tidak Ada Gambar
