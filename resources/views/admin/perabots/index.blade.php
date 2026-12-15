@@ -106,7 +106,12 @@
                                             <td>{{ $item->id_perabot }}</td>
                                             <td>
                                                 @if ($item->gambar)
-                                                    <img src="{{ asset('storage/' . $item->gambar) }}" alt="{{ $item->nama_perabot }}" width="60" height="60" style="object-fit: cover;" class="rounded">
+                                                    @php
+                                                        $imgSrc = \Illuminate\Support\Str::startsWith($item->gambar, ['http://', 'https://'])
+                                                            ? $item->gambar
+                                                            : asset($item->gambar);
+                                                    @endphp
+                                                    <img src="{{ $imgSrc }}" alt="{{ $item->nama_perabot }}" width="60" height="60" style="object-fit: cover;" class="rounded">
                                                 @else
                                                     <span class="text-muted small">-</span>
                                                 @endif
